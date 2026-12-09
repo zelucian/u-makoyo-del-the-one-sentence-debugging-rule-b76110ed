@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/zelucian/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
 [![reward](https://make.fun/badge/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/zelucian/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-one-sentence-debugging-rule-b76110ed)
 
-A tiny Node program that writes one debugging rule to /output/entry.txt: debug the code that actually ran by printing the real inputs, state, and config at the failure point before changing anything.
+A tiny Node program that writes a single debugging rule to /output/entry.txt — debug the code that actually ran: print the real inputs, state, and config at the failure point before changing anything.
 
 ## Run it
 
